@@ -50,6 +50,8 @@ graph LR
 │   ├── models/         # Model Definitions & Training
 │   ├── serving/        # FastAPI Server & Model Registry
 │   └── visualization/  # Dashboard & Plots
+├── 04_ml_pipeline/    # Airflow DockerOperator 파이프라인 가이드 (전처리 → 학습 → 벤치마크)
+├── scripts/            # 보조 스크립트
 ├── tests/              # Unit Tests
 └── requirements.txt    # Dependencies
 ```
